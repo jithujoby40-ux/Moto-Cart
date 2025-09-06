@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Moto Cart</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="font-sans">
+  <!-- Hero Section with Background -->
+  <div class="relative bg-cover bg-center min-h-screen" style="background-image: url('./img/home.jpeg');">
+    <!-- dark overlay -->
+    <div class="absolute inset-0 bg-black/60"></div>
+
+    <!-- Navbar -->
+    <header class="relative z-10">
+      <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+        <!-- Logo -->
+        <img src="./img/logo-removebg-preview.png" alt="logo" class="w-28 md:w-32">
+
+        <!-- Desktop Menu -->
+        <ul class="hidden md:flex space-x-8 text-white font-medium">
+          <li><a href="#" class="hover:text-yellow-400">Home</a></li>
+          <li><a href="#" class="hover:text-yellow-400">Brands</a></li>
+          <li><a href="#" class="hover:text-yellow-400">About</a></li>
+          <li><a href="#" class="hover:text-yellow-400">Contact</a></li>
+        </ul>
+
+        <!-- Book Now Button (desktop) -->
+        <div class="hidden md:block">
+          <a href="#" class="bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 transition">
+            View Cart
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="menu-btn" class="md:hidden text-white text-3xl focus:outline-none">
+          ☰
+        </button>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden flex flex-col items-center space-y-4 bg-black/80 py-6 text-white">
+        <a href="#" class="text-orange-400">Home</a>
+        <a href="#" class="text-orange-400">Brands</a>
+        <a href="#" class="text-orange-400">About</a>
+        <a href="#" class="text-orange-400">Contact</a>
+        <!-- <a href="#" class="bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 transition">
+          View Cart
+        </a> -->
+      </div>
+    </header>
+
+    <!-- Landing Section -->
+    <section class="relative z-10 grid md:grid-cols-2 items-center gap-8 px-6 pt-16 md:pt-24 max-w-7xl mx-auto">
+      <div class="text-white">
+        <h1 class="text-4xl md:text-6xl font-semibold leading-tight mb-5">
+          Rev-Up Your Ride <br>
+          With Genuine Parts
+        </h1>
+        <p class="text-lg md:text-xl mb-6">
+          Unleashing Superiority In Two-Wheeler Parts!
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#" class="bg-orange-400 py-3 px-8 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 transition">
+            Order Now
+          </a>
+          <!-- <a href="#" class="underline hover:text-yellow-400">Download App ↓</a> -->
+        </div>
+      </div>
+    </section>
+  </div>
+    <!-- Script for mobile menu toggle -->
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+<!-- available parts -->
+<div class="relative bg-cover bg-center min-h-screen" style="background-image: url('./img/home.jpg');">
+  <!-- dark overlay for readability -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative z-10 mx-auto max-w-7xl px-6 py-16">
+    <h1 class="text-3xl font-bold text-white text-center pb-10">
+      Available Brands
+    </h1>
+    <!-- grid -->
+    <div class="mt-6 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+      
+                <!-- Card Example -->
+<!-- bajaj -->
+<div class=" rounded-xl shadow-lg overflow-hidden bg-white flex flex-col items-center p-4
+            transform transition-all duration-300 ease-in-out
+            hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+  <img src="img/bajaj 2.jpg" alt="Bajaj" class="w-full h-48 object-contain" />
+  <h3 class="text-lg font-semibold text-gray-800 mt-4">Bajaj</h3>
+  <a href="#"
+     class="mt-6 bg-orange-400 py-2 px-6 rounded-3xl font-medium 
+            hover:bg-transparent hover:border hover:border-yellow-300 
+            transition-all duration-300 ease-in-out">
+    Check-Out
+  </a>
+</div>
+
+
+<!-- ktm -->
+      <div class=" rounded-xl shadow-lg overflow-hidden bg-white flex flex-col items-center p-4 transform transition-all duration-300 ease-in-out
+            hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="img/ktm.jpeg" alt="KTM" class="w-full h-48 object-contain" />
+        <h3 class="text-lg font-semibold text-gray-800 mt-4">KTM</h3>
+        <a href="#"
+           class="mt-6 bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 text-center">
+          Check-Out
+        </a>
+      </div>
+<!-- husqvarna -->
+      <div class=" rounded-xl shadow-lg overflow-hidden bg-white flex flex-col items-center p-4 transform transition-all duration-300 ease-in-out
+            hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="img/husqvarna.png" alt="Husqvarna" class="w-full h-48 object-contain" />
+        <h3 class="text-lg font-semibold text-gray-800 mt-4">Husqvarna</h3>
+        <a href="#"
+           class="mt-6 bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 text-center">
+          Check-Out
+        </a>
+      </div>
+<!-- honda -->
+      <div class=" rounded-xl shadow-lg overflow-hidden bg-white flex flex-col items-center p-4 transform transition-all duration-300 ease-in-out
+            hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="img/honda.png" alt="Honda" class="w-full h-48 object-contain" />
+        <h3 class="text-lg font-semibold text-gray-800 mt-4">Honda</h3>
+        <a href="#"
+           class="mt-6 bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 text-center">
+          Check-Out
+        </a>
+      </div>
+<!-- TVS -->
+      <div class=" rounded-xl shadow-lg overflow-hidden bg-white flex flex-col items-center p-4 transform transition-all duration-300 ease-in-out
+            hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="img/TVS.png" alt="Honda" class="w-full h-48 object-contain" />
+        <h3 class="text-lg font-semibold text-gray-800 mt-4">TVS</h3>
+        <a href="#"
+           class="mt-6 bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 text-center">
+          Check-Out
+        </a>
+      </div>
+<!-- suzuki -->
+      <div class=" rounded-xl shadow-lg overflow-hidden bg-white flex flex-col items-center p-4 transform transition-all duration-300 ease-in-out
+            hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="img/suzuki.png" alt="Honda" class="w-full h-48 object-contain" />
+        <h3 class="text-lg font-semibold text-gray-800 mt-4">SUZUKI</h3>
+        <a href="#"
+           class="mt-6 bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 text-center">
+          Check-Out
+        </a>
+      </div>
+<!-- kawasaki -->
+      <div class=" rounded-xl shadow-lg overflow-hidden bg-white flex flex-col items-center p-4 transform transition-all duration-300 ease-in-out
+            hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="img/kawasaki 2.png" alt="Honda" class="w-full h-48 object-contain" />
+        <h3 class="text-lg font-semibold text-gray-800 mt-4">KAWASAKI</h3>
+        <a href="#"
+           class="mt-6 bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 text-center">
+          Check-Out
+        </a>
+      </div>
+<!-- yamaha -->
+      <div class=" rounded-xl shadow-lg overflow-hidden bg-white flex flex-col items-center p-4 transform transition-all duration-300 ease-in-out
+            hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
+        <img src="img/yamaha.jpg" alt="Honda" class="w-full h-48 object-contain" />
+        <h3 class="text-lg font-semibold text-gray-800 mt-4">YAMAHA</h3>
+        <a href="#"
+           class="mt-6 bg-orange-400 py-2 px-6 rounded-3xl font-medium hover:bg-transparent hover:border hover:border-yellow-300 text-center">
+          Check-Out
+        </a>
+      </div>
+
+      
+      
+    </div>
+  </div>
+</div>
+
+<!-- Slider Section -->
+<section 
+  class="relative w-full min-h-screen px-6 py-12 bg-cover bg-center"
+  style="background-image: url('./img/home.jpeg');">
+
+  <h2 class="text-white font-bold text-center text-3xl mb-8">OTHER ACCESSORIES</h2>
+  <!-- Left Arrow -->
+  <button id="slide-left" class="absolute left-4 top-1/2 -translate-y-1/2 
+                 z-10 bg-orange-400 text-black w-12 h-12 flex items-center justify-center 
+                 rounded-full shadow-lg hover:bg-gray-200 transition duration-300 hover:scale-110">
+    &#10094;
+  </button>
+
+
+  <!-- Cards Container -->
+  <div id="slider" class="flex gap-5 overflow-x-auto overflow-y-hidden scrollbar-hide scroll-smooth px-10 pt-10">>
+    
+    <!-- Card 1 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./img/fog lamp.jpg" alt="Days Gone" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Fog Lamp</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          LED Fog Lights with Yellow Filter Cap for Bikes, Cars, Jeeps - Ride India Ride
+
+        </p>
+         <a href="#" class="inline-block bg-orange-500 text-white font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-orange-600 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./img/custom crash guard.webp" alt="Spider Man" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white"> Custom Crash Guard</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Made For Royal Enfield GUERRILLA 450 Material
+        </p>
+          <a href="#" class="inline-block bg-orange-500 text-white font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-orange-600 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./img/led indicators.avif" alt="God of War" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Led Indicators</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Universal Waterproof Bright Yellow LED Indicators for Motorbikes and Scooters
+        </p>
+         <a href="#" class="inline-block bg-orange-500 text-white font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-orange-600 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./img/brake lever.webp" alt="God of War" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Brake lever</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          BREMBO RCS RADIAL HYDRAULIC CLUTCH AND BRAKE LEVER SET
+        </p>
+          <a href="#" class="inline-block bg-orange-500 text-white font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-orange-600 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+     <!-- Card 5 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./img/brake pads.jpg" alt="God of War" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Brake Pads</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Crank1 Ceramic Brake Pads for Yamaha R15 V3
+        </p>
+         <a href="#" class="inline-block bg-orange-500 text-white font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-orange-600 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+  </div>
+
+ <!-- Right Arrow -->
+  <button id="slide-right" class="absolute right-4 top-1/2 -translate-y-1/2 
+                 z-10 bg-orange-400 text-black w-12 h-12 flex items-center justify-center 
+                 rounded-full shadow-lg hover:bg-gray-200 transition duration-300 hover:scale-110">
+    &#10095;
+  </button>
+</section>
+<!-- Slider Script -->
+<script>
+  const slider = document.getElementById('slider');
+  const slideLeft = document.getElementById('slide-left');
+  const slideRight = document.getElementById('slide-right');
+
+  slideLeft.addEventListener('click', () => {
+    slider.scrollBy({
+      left: -300, // scroll left by 300px
+      behavior: 'smooth'
+    });
+  });
+
+  slideRight.addEventListener('click', () => {
+    slider.scrollBy({
+      left: 300, // scroll right by 300px
+      behavior: 'smooth'
+    });
+  });
+</script>
+
+
+<!-- About Section -->
+<section class="relative bg-cover bg-center py-20 min-h-screen" style="background-image: url('./img/home.jpeg');">
+  <!-- dark overlay for text readability -->
+  <div class="absolute inset-0 bg-black/70"></div>
+
+  <div class="relative z-10 max-w-6xl mx-auto px-6 text-center text-white mt-40">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">About Moto Cart</h2>
+    <p class="max-w-3xl mx-auto text-lg mb-8">
+      At <span class="text-orange-400 font-semibold">Moto Cart</span>, we are committed to delivering 
+      <span class="font-semibold">genuine two-wheeler parts</span> and accessories with the best quality 
+      and trust. From brands like KTM, Yamaha, Honda, and more, our mission is to ensure 
+      every rider finds the perfect fit for their journey.
+    </p>
+    <a href="#"
+       class="bg-orange-500 text-white py-3 px-8 rounded-3xl font-medium 
+              hover:bg-orange-600 transition">
+      Learn More
+    </a>
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="bg-[#1c1c1c] text-gray-300 py-12">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+    
+    <!-- Logo + About -->
+    <div>
+      <img src="./img/logo-removebg-preview.png" alt="Moto Cart" class="w-32 mb-4">
+      <p class="text-sm">
+        Moto Cart is your trusted partner for premium two-wheeler parts & accessories, 
+        ensuring every ride is safe, reliable, and powerful.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-orange-400 font-semibold mb-4">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-orange-400">Home</a></li>
+        <li><a href="#" class="hover:text-orange-400">Brands</a></li>
+        <li><a href="#" class="hover:text-orange-400">About</a></li>
+        <li><a href="#" class="hover:text-orange-400">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Support -->
+    <div>
+      <h3 class="text-orange-400 font-semibold mb-4">Support</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-orange-400">Help Center</a></li>
+        <li><a href="#" class="hover:text-orange-400">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-orange-400">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h3 class="text-orange-400 font-semibold mb-4">Contact Us</h3>
+      <p class="text-sm">📍 Kochi, Kerala, India</p>
+      <p class="text-sm">📞 +91 98765 43210</p>
+      <p class="text-sm">✉️ support@motocart.com</p>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-orange-400">
+    © 2025 Moto Cart. All Rights Reserved.
+  </div>
+</footer>
+
+
+
+  </div>
+</div>
+
+</body>
+</html>
